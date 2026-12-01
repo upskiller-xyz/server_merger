@@ -424,13 +424,92 @@ ignore:
       type: binary
 
   # ffmpeg 8.1.2 bundled in the opencv wheel (only for cv2 video I/O):
-  # CVE-2026-137907 (High, fixed in ffmpeg 8.1.3) published 2026-11-28; no
-  # opencv wheel bundles a fixed ffmpeg yet (checked 2026-12-01). The
+  # CVE-2026-137907 (High, fixed in ffmpeg 8.1.3) and the 13 High/Critical
+  # advisories of the 1357xx batch published 2026-11-28 (fixed in ffmpeg 9.1);
+  # no opencv wheel bundles a fixed ffmpeg yet (checked 2026-12-01). The
   # service never opens video (no VideoCapture/VideoWriter), so libavcodec
   # is not reached. Scoped to this ffmpeg version so a newer wheel drops
   # the match.
   # expires: 2027-01-15
   - vulnerability: CVE-2026-137907
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135706
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135709
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135722
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135723
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135725
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135734
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135736
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135737
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135738
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135739
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135740
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135742
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135743
     package:
       name: ffmpeg
       version: 8.1.2
