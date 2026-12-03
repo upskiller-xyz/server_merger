@@ -28,6 +28,110 @@ ignore:
   # stays on opencv 4 until that is resolved. Each entry is scoped to ffmpeg
   # 8.1.2, so a newer wheel drops the match.
 
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135706
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135709
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135722
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135723
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135725
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135734
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 Critical, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135736
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135737
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135738
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135739
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135740
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 High, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135742
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
+  # ffmpeg 8.1.2 Critical, fixed in ffmpeg 9.1, not in an opencv 4 wheel.
+  # expires: 2027-01-15
+  - vulnerability: CVE-2026-135743
+    package:
+      name: ffmpeg
+      version: 8.1.2
+      type: binary
+
   # ffmpeg 8.1.2 High, fixed in ffmpeg 8.1.3, not yet in an opencv 4 wheel.
   # expires: 2027-01-15
   - vulnerability: CVE-2026-107695
